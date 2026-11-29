@@ -1,0 +1,8 @@
+{
+  "name": "cb-btc-dip-rebound",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {"start": "node main.ts"}
+}
